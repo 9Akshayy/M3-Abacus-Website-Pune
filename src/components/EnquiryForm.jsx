@@ -68,11 +68,11 @@ export default function EnquiryForm() {
         
         {/* Header */}
         <div className="text-center mb-8 sm:mb-10">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-amber-200 text-amber-800 text-xs font-bold mb-3 shadow-xs">
-            <img src={ACADEMY_INFO.logo} alt="Logo" className="w-4 h-4 object-contain" />
-            <span>Master Maths Mind Abacus Academy • RJ Group</span>
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-amber-200 text-amber-800 text-[11px] sm:text-xs font-bold mb-3 shadow-xs max-w-full">
+            <img src={ACADEMY_INFO.logo} alt="Logo" className="w-4 h-4 object-contain shrink-0" />
+            <span className="truncate">Master Maths Mind Abacus Academy • RJ Group</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold font-display text-slate-900 tracking-tight mb-2">
+          <h2 className="text-2xl sm:text-4xl font-extrabold font-display text-slate-900 tracking-tight mb-2">
             Book Your Free 45-Min Demo Class
           </h2>
           <p className="text-xs sm:text-sm text-slate-600 max-w-lg mx-auto">
@@ -81,7 +81,7 @@ export default function EnquiryForm() {
         </div>
 
         {/* Card Form */}
-        <div className="bg-white rounded-3xl p-6 sm:p-10 shadow-xl border border-slate-100 relative">
+        <div className="bg-white rounded-2xl sm:rounded-3xl p-4 sm:p-10 shadow-xl border border-slate-100 relative">
           
           {successData ? (
             <div className="text-center py-6 animate-fadeIn">
@@ -108,11 +108,11 @@ export default function EnquiryForm() {
                     {successData.id}
                   </span>
                 </div>
-                <div className="flex justify-between">
+                <div className="flex flex-wrap justify-between gap-1">
                   <span className="text-slate-500">Child:</span>
                   <span className="font-bold text-slate-800">{successData.childName} (Age {successData.childAge})</span>
                 </div>
-                <div className="flex justify-between">
+                <div className="flex flex-wrap justify-between gap-1">
                   <span className="text-slate-500">Selected Slot:</span>
                   <span className="font-bold text-slate-800">{successData.preferredSlot}</span>
                 </div>
@@ -150,7 +150,7 @@ export default function EnquiryForm() {
                     Parent's Full Name *
                   </label>
                   <div className="relative">
-                    <User className="w-4 h-4 text-slate-400 absolute left-3.5 top-3" />
+                    <User className="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5 sm:top-3" />
                     <input
                       type="text"
                       name="parentName"
@@ -158,7 +158,7 @@ export default function EnquiryForm() {
                       onChange={handleChange}
                       required
                       placeholder="e.g. Ramesh Gupta"
-                      className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 bg-slate-50/50"
+                      className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 text-base sm:text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 bg-slate-50/50"
                     />
                   </div>
                 </div>
@@ -168,7 +168,7 @@ export default function EnquiryForm() {
                     Child's Name *
                   </label>
                   <div className="relative">
-                    <User className="w-4 h-4 text-slate-400 absolute left-3.5 top-3" />
+                    <User className="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5 sm:top-3" />
                     <input
                       type="text"
                       name="childName"
@@ -176,7 +176,7 @@ export default function EnquiryForm() {
                       onChange={handleChange}
                       required
                       placeholder="e.g. Anaya Gupta"
-                      className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 bg-slate-50/50"
+                      className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 text-base sm:text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 bg-slate-50/50"
                     />
                   </div>
                 </div>
@@ -191,7 +191,7 @@ export default function EnquiryForm() {
                     name="childAge"
                     value={formData.childAge}
                     onChange={handleChange}
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 bg-slate-50/50"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-base sm:text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 bg-slate-50/50"
                   >
                     {[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14].map(age => (
                       <option key={age} value={age}>
@@ -206,7 +206,7 @@ export default function EnquiryForm() {
                     WhatsApp / Phone Number *
                   </label>
                   <div className="relative">
-                    <Phone className="w-4 h-4 text-emerald-600 absolute left-3.5 top-3" />
+                    <Phone className="w-4 h-4 text-emerald-600 absolute left-3.5 top-3.5 sm:top-3" />
                     <input
                       type="tel"
                       name="phone"
@@ -214,7 +214,7 @@ export default function EnquiryForm() {
                       onChange={handleChange}
                       required
                       placeholder="+91 98765 43210"
-                      className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 bg-slate-50/50"
+                      className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 text-base sm:text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 bg-slate-50/50"
                     />
                   </div>
                 </div>
@@ -229,7 +229,7 @@ export default function EnquiryForm() {
                     name="mode"
                     value={formData.mode}
                     onChange={handleChange}
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 bg-slate-50/50"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-base sm:text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 bg-slate-50/50"
                   >
                     <option value="Online Live">Online Live (Global 1:5 Batch)</option>
                     <option value="Offline Classroom">Offline Learning Center</option>
@@ -244,7 +244,7 @@ export default function EnquiryForm() {
                     name="preferredSlot"
                     value={formData.preferredSlot}
                     onChange={handleChange}
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 bg-slate-50/50"
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-base sm:text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 bg-slate-50/50"
                   >
                     <option value="Weekend Morning (Saturday 10:30 AM)">Weekend Morning (Saturday 10:30 AM)</option>
                     <option value="Weekend Evening (Saturday 4:30 PM)">Weekend Evening (Saturday 4:30 PM)</option>

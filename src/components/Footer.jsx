@@ -4,13 +4,13 @@ import { ACADEMY_INFO } from '../data/academyData';
 
 export default function Footer() {
   return (
-    <footer className="bg-slate-950 text-white pt-12 pb-10 border-t border-slate-900">
+    <footer className="bg-slate-950 text-white pt-10 sm:pt-12 pb-28 sm:pb-10 border-t border-slate-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10 pb-10 border-b border-slate-800/80">
+        <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-10 pb-8 sm:pb-10 border-b border-slate-800/80">
           
-          {/* Brand Info with Official Logo (Spans 4 columns on desktop) */}
-          <div className="sm:col-span-2 lg:col-span-4 space-y-4">
+          {/* Brand Info with Official Logo (Spans full width on mobile, 4 columns on desktop) */}
+          <div className="col-span-2 lg:col-span-4 space-y-4">
             <div className="flex items-center gap-3">
               <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-white p-1 shrink-0 shadow-sm flex items-center justify-center overflow-hidden border border-slate-200">
                 <img
@@ -39,8 +39,8 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Quick Links (Spans 2 columns on desktop) */}
-          <div className="sm:col-span-1 lg:col-span-2">
+          {/* Quick Links (Spans 1 col on mobile, 2 columns on desktop) */}
+          <div className="col-span-1 lg:col-span-2">
             <h4 className="text-xs font-bold font-display text-white uppercase tracking-wider mb-3">
               Navigation
             </h4>
@@ -53,8 +53,8 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Programs (Spans 3 columns on desktop) */}
-          <div className="sm:col-span-1 lg:col-span-3">
+          {/* Programs (Spans 1 col on mobile, 3 columns on desktop) */}
+          <div className="col-span-1 lg:col-span-3">
             <h4 className="text-xs font-bold font-display text-white uppercase tracking-wider mb-3">
               Programs
             </h4>
@@ -67,8 +67,8 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Contact Desk & WhatsApp (Spans 3 columns on desktop) */}
-          <div className="sm:col-span-2 lg:col-span-3">
+          {/* Contact Desk & WhatsApp (Full width on mobile, 3 columns on desktop) */}
+          <div className="col-span-2 lg:col-span-3">
             <h4 className="text-xs font-bold font-display text-white uppercase tracking-wider mb-3">
               Admissions Desk
             </h4>
@@ -103,7 +103,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom */}
-        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-slate-500">
+        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-slate-500 text-center sm:text-left">
           <p>© {new Date().getFullYear()} Master Maths Mind Abacus Academy (RJ Group). All rights reserved.</p>
           <div className="flex items-center gap-4">
             <a href="#" className="hover:text-slate-400 transition">Privacy Policy</a>

@@ -21,11 +21,11 @@ export default function Testimonials() {
         </div>
 
         {/* 3 Clean Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8 sm:mb-10">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 mb-8 sm:mb-10">
           {TESTIMONIALS.map((t, idx) => (
             <div
               key={idx}
-              className="bg-slate-50 p-6 rounded-2xl border border-slate-100 flex flex-col justify-between shadow-xs"
+              className="bg-slate-50 p-5 sm:p-6 rounded-2xl border border-slate-100 flex flex-col justify-between shadow-xs"
             >
               <div>
                 <div className="flex text-amber-400 mb-3">
@@ -54,17 +54,17 @@ export default function Testimonials() {
         </div>
 
         {/* Accreditations Bar */}
-        <div className="bg-slate-50 border border-slate-100 rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-around gap-4 text-xs font-semibold text-slate-600">
-          <div className="flex items-center gap-2">
-            <ShieldCheck className="w-4 h-4 text-emerald-600" />
+        <div className="bg-slate-50 border border-slate-100 rounded-2xl p-4 sm:p-5 grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 text-xs font-semibold text-slate-600">
+          <div className="flex items-center justify-center gap-2">
+            <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0" />
             <span>RJ Group Educational Excellence</span>
           </div>
-          <div className="flex items-center gap-2">
-            <ShieldCheck className="w-4 h-4 text-emerald-600" />
+          <div className="flex items-center justify-center gap-2">
+            <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0" />
             <span>ISO 9001:2015 Certified Curriculum</span>
           </div>
-          <div className="flex items-center gap-2">
-            <ShieldCheck className="w-4 h-4 text-emerald-600" />
+          <div className="flex items-center justify-center gap-2">
+            <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0" />
             <span>100% Certified Senior Trainers</span>
           </div>
         </div>

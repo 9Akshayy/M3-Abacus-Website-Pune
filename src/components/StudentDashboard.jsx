@@ -41,11 +41,11 @@ export default function StudentDashboard() {
         </div>
 
         {/* Dashboard Card Container */}
-        <div className="bg-slate-800/90 border border-slate-700/80 rounded-3xl p-6 sm:p-8 shadow-2xl">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div className="bg-slate-800/90 border border-slate-700/80 rounded-2xl sm:rounded-3xl p-4 sm:p-8 shadow-2xl">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-8 items-center">
             
             {/* Left: Student Profile Card with Attractive Child Photo */}
-            <div className="lg:col-span-4 bg-slate-900/90 border border-slate-700 rounded-2xl p-6 flex flex-col items-center text-center">
+            <div className="lg:col-span-4 bg-slate-900/90 border border-slate-700 rounded-2xl p-5 sm:p-6 flex flex-col items-center text-center">
               
               <div className="relative mb-4">
                 <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl overflow-hidden border-2 border-amber-500 shadow-lg">
@@ -88,11 +88,11 @@ export default function StudentDashboard() {
             </div>
 
             {/* Right: Clean Metric Badges & Flash Drill */}
-            <div className="lg:col-span-8 space-y-6">
+            <div className="lg:col-span-8 space-y-4 sm:space-y-6">
               
               {/* 4 Clean Metric Cards */}
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3.5">
-                <div className="bg-slate-900 border border-slate-700/80 rounded-2xl p-4">
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3.5">
+                <div className="bg-slate-900 border border-slate-700/80 rounded-2xl p-3.5 sm:p-4">
                   <div className="flex items-center justify-between text-amber-400 mb-1.5">
                     <Zap className="w-4 h-4" />
                     <span className="text-[9px] uppercase font-bold text-slate-400">Avg Speed</span>
@@ -101,7 +101,7 @@ export default function StudentDashboard() {
                   <p className="text-[10px] text-slate-400 mt-0.5">per mental calculation</p>
                 </div>
 
-                <div className="bg-slate-900 border border-slate-700/80 rounded-2xl p-4">
+                <div className="bg-slate-900 border border-slate-700/80 rounded-2xl p-3.5 sm:p-4">
                   <div className="flex items-center justify-between text-emerald-400 mb-1.5">
                     <Target className="w-4 h-4" />
                     <span className="text-[9px] uppercase font-bold text-slate-400">Accuracy</span>
@@ -110,7 +110,7 @@ export default function StudentDashboard() {
                   <p className="text-[10px] text-slate-400 mt-0.5">across 500+ questions</p>
                 </div>
 
-                <div className="bg-slate-900 border border-slate-700/80 rounded-2xl p-4">
+                <div className="bg-slate-900 border border-slate-700/80 rounded-2xl p-3.5 sm:p-4">
                   <div className="flex items-center justify-between text-orange-400 mb-1.5">
                     <Flame className="w-4 h-4" />
                     <span className="text-[9px] uppercase font-bold text-slate-400">Streak</span>
@@ -119,7 +119,7 @@ export default function StudentDashboard() {
                   <p className="text-[10px] text-slate-400 mt-0.5">daily practice streak</p>
                 </div>
 
-                <div className="bg-slate-900 border border-slate-700/80 rounded-2xl p-4">
+                <div className="bg-slate-900 border border-slate-700/80 rounded-2xl p-3.5 sm:p-4">
                   <div className="flex items-center justify-between text-blue-400 mb-1.5">
                     <Trophy className="w-4 h-4" />
                     <span className="text-[9px] uppercase font-bold text-slate-400">Sums Solved</span>
@@ -130,7 +130,7 @@ export default function StudentDashboard() {
               </div>
 
               {/* Flash Sprint Interactive Simulation Box */}
-              <div className="bg-slate-900 border border-slate-700 rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+              <div className="bg-slate-900 border border-slate-700 rounded-2xl p-4 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
                 <div>
                   <h4 className="text-base font-bold font-display text-white">
                     Simulate 10-Second Flash Anzan Speed Drill
@@ -143,7 +143,7 @@ export default function StudentDashboard() {
                 <button
                   onClick={runFlashDrill}
                   disabled={drillRunning}
-                  className="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs uppercase tracking-wider transition flex items-center gap-2 whitespace-nowrap disabled:opacity-70 cursor-pointer shadow-md"
+                  className="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs uppercase tracking-wider transition flex items-center justify-center gap-2 whitespace-nowrap disabled:opacity-70 cursor-pointer shadow-md"
                 >
                   {drillRunning ? (
                     <>
@@ -160,9 +160,9 @@ export default function StudentDashboard() {
               </div>
 
               {drillResult && (
-                <div className="p-3.5 rounded-xl bg-emerald-950/80 border border-emerald-500/40 flex items-center justify-between text-xs animate-fadeIn">
+                <div className="p-3.5 rounded-xl bg-emerald-950/80 border border-emerald-500/40 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left text-xs animate-fadeIn">
                   <div className="flex items-center gap-2 text-emerald-300 font-bold">
-                    <CheckCircle className="w-4 h-4 text-emerald-400" />
+                    <CheckCircle className="w-4 h-4 text-emerald-400 shrink-0" />
                     <span>Completed: {drillResult.score} at {drillResult.speed}!</span>
                   </div>
                   <a href="#enquiry" className="text-amber-400 font-bold underline hover:text-amber-300">

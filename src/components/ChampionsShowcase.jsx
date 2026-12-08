@@ -38,11 +38,11 @@ export default function ChampionsShowcase() {
 
         {/* Bento Grid Showcase */}
         {/* Bento Grid Showcase - Perfectly Symmetrical 50/50 Split */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-stretch">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-6 lg:gap-8 items-stretch">
           
           {/* Main Large Trophy Group Photo Card (Left / 50%) */}
-          <div className="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200/90 shadow-md flex flex-col justify-between h-full group">
-            <div className="relative rounded-2xl overflow-hidden aspect-[16/11] bg-slate-100 shadow-inner flex-1 mb-4">
+          <div className="bg-white rounded-2xl sm:rounded-3xl p-4 sm:p-6 border border-slate-200/90 shadow-md flex flex-col justify-between h-full group">
+            <div className="relative rounded-xl sm:rounded-2xl overflow-hidden aspect-[4/3] sm:aspect-[16/11] bg-slate-100 shadow-inner flex-1 mb-3.5 sm:mb-4">
               <img
                 src={groupImages[activeGroupIndex].src}
                 alt={groupImages[activeGroupIndex].title}
@@ -50,16 +50,16 @@ export default function ChampionsShowcase() {
               />
 
               {/* Overlays on Image */}
-              <div className="absolute top-3.5 left-3.5 bg-slate-950/85 backdrop-blur-md text-white text-[11px] font-bold px-3 py-1.5 rounded-full flex items-center gap-1.5 border border-white/20 shadow-sm">
-                <Trophy className="w-3.5 h-3.5 text-amber-400" />
-                <span>Annual Abacus Championship Winners</span>
+              <div className="absolute top-2.5 left-2.5 sm:top-3.5 sm:left-3.5 bg-slate-950/85 backdrop-blur-md text-white text-[10px] sm:text-[11px] font-bold px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-full flex items-center gap-1.5 border border-white/20 shadow-sm max-w-[calc(100%-1.25rem)]">
+                <Trophy className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-amber-400 shrink-0" />
+                <span className="truncate">Annual Abacus Championship Winners</span>
               </div>
 
               {/* Photo Switcher Buttons */}
-              <div className="absolute bottom-3.5 right-3.5 flex items-center gap-1.5 bg-slate-950/80 backdrop-blur-md p-1 rounded-xl border border-white/20 text-xs text-white shadow-sm">
+              <div className="absolute bottom-2.5 right-2.5 sm:bottom-3.5 sm:right-3.5 flex items-center gap-1 sm:gap-1.5 bg-slate-950/80 backdrop-blur-md p-1 rounded-xl border border-white/20 text-xs text-white shadow-sm">
                 <button
                   onClick={() => setActiveGroupIndex(0)}
-                  className={`px-3 py-1 rounded-lg text-[10px] font-bold transition ${
+                  className={`px-2.5 sm:px-3 py-1 rounded-lg text-[10px] font-bold transition ${
                     activeGroupIndex === 0
                       ? 'bg-[#FF5E00] text-white shadow-xs'
                       : 'text-slate-300 hover:text-white'
@@ -69,7 +69,7 @@ export default function ChampionsShowcase() {
                 </button>
                 <button
                   onClick={() => setActiveGroupIndex(1)}
-                  className={`px-3 py-1 rounded-lg text-[10px] font-bold transition ${
+                  className={`px-2.5 sm:px-3 py-1 rounded-lg text-[10px] font-bold transition ${
                     activeGroupIndex === 1
                       ? 'bg-[#FF5E00] text-white shadow-xs'
                       : 'text-slate-300 hover:text-white'
@@ -81,7 +81,7 @@ export default function ChampionsShowcase() {
             </div>
 
             {/* Bottom Caption & Stats */}
-            <div className="pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3 text-xs">
+            <div className="pt-3 border-t border-slate-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2.5 sm:gap-3 text-xs">
               <div>
                 <h4 className="font-bold text-slate-900 text-sm">
                   {groupImages[activeGroupIndex].title}
@@ -91,7 +91,7 @@ export default function ChampionsShowcase() {
                 </p>
               </div>
 
-              <div className="flex items-center gap-1.5 bg-amber-50 text-amber-900 border border-amber-200 px-3.5 py-1.5 rounded-xl font-bold text-xs shrink-0">
+              <div className="flex items-center gap-1.5 bg-amber-50 text-amber-900 border border-amber-200 px-3 sm:px-3.5 py-1.5 rounded-xl font-bold text-xs shrink-0">
                 <Award className="w-4 h-4 text-[#FF5E00]" />
                 <span>25+ Gold Trophies Won</span>
               </div>
@@ -99,11 +99,11 @@ export default function ChampionsShowcase() {
           </div>
 
           {/* Right Column: Prodigy Spotlight & Academy Seal (Right / 50%) */}
-          <div className="flex flex-col gap-6 justify-between h-full">
+          <div className="flex flex-col gap-5 sm:gap-6 justify-between h-full">
             
             {/* Card 1: Real Student Prodigy with Soroban Abacus */}
-            <div className="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200/90 shadow-md flex items-center gap-5 flex-1">
-              <div className="relative w-28 sm:w-32 h-28 sm:h-32 rounded-2xl overflow-hidden shrink-0 border-2 border-amber-400/90 shadow-sm">
+            <div className="bg-white rounded-2xl sm:rounded-3xl p-4 sm:p-6 border border-slate-200/90 shadow-md flex flex-col sm:flex-row items-center text-center sm:text-left gap-3.5 sm:gap-5 flex-1">
+              <div className="relative w-24 h-24 sm:w-32 sm:h-32 rounded-2xl overflow-hidden shrink-0 border-2 border-amber-400/90 shadow-sm">
                 <img
                   src="/student-girl-abacus.jpg"
                   alt="Student practicing Japanese Soroban Abacus"
@@ -124,7 +124,7 @@ export default function ChampionsShowcase() {
                 <p className="text-[11px] text-slate-600 leading-relaxed">
                   Trained with authentic physical beads, transitioning into pure mental calculation (Anzan).
                 </p>
-                <div className="pt-0.5 flex items-center gap-1 text-[11px] text-emerald-700 font-bold">
+                <div className="pt-0.5 flex items-center justify-center sm:justify-start gap-1 text-[11px] text-emerald-700 font-bold">
                   <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
                   <span>5x Faster than Calculator</span>
                 </div>
@@ -132,7 +132,7 @@ export default function ChampionsShowcase() {
             </div>
 
             {/* Card 2: Official Academy Seal & Championship Track Record */}
-            <div className="bg-slate-900 text-white rounded-3xl p-5 sm:p-6 border border-slate-800 shadow-md flex flex-col justify-between flex-1">
+            <div className="bg-slate-900 text-white rounded-2xl sm:rounded-3xl p-4 sm:p-6 border border-slate-800 shadow-md flex flex-col justify-between flex-1">
               <div className="flex items-center gap-3.5 mb-2">
                 <img
                   src="/logo-red.jpg"
@@ -165,11 +165,11 @@ export default function ChampionsShowcase() {
               </div>
 
               {/* Action Button */}
-              <div className="pt-2 flex items-center justify-between gap-3">
+              <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2.5 sm:gap-3 text-center sm:text-left">
                 <span className="text-[11px] text-slate-400">Admissions open for next tournament batch!</span>
                 <a
                   href="#enquiry"
-                  className="px-4 py-2 rounded-xl bg-[#FF5E00] hover:bg-orange-600 text-white font-bold text-xs uppercase tracking-wider transition whitespace-nowrap flex items-center gap-1 shadow-xs"
+                  className="px-4 py-2.5 sm:py-2 rounded-xl bg-[#FF5E00] hover:bg-orange-600 text-white font-bold text-xs uppercase tracking-wider transition whitespace-nowrap flex items-center justify-center gap-1 shadow-xs"
                 >
                   <span>Enroll Child</span>
                   <ArrowRight className="w-3.5 h-3.5" />

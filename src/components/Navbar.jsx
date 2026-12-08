@@ -25,29 +25,29 @@ export default function Navbar() {
   return (
     <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-200 ${
       scrolled 
-        ? 'bg-white/95 backdrop-blur-md shadow-sm py-2.5 border-b border-slate-100' 
-        : 'bg-white py-3.5 border-b border-slate-100'
+        ? 'bg-white/95 backdrop-blur-md shadow-sm py-2 sm:py-2.5 border-b border-slate-100' 
+        : 'bg-white py-2.5 sm:py-3.5 border-b border-slate-100'
     }`}>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between gap-2">
           
           {/* Logo Brand matching mockup */}
-          <a href="#" className="flex items-center gap-2.5 group">
+          <a href="#" className="flex items-center gap-2 sm:gap-2.5 min-w-0 group">
             <img
               src="/logo.jpg"
               alt="Master Maths Mind Abacus Academy"
-              className="h-10 sm:h-12 w-auto object-contain"
+              className="h-9 w-9 sm:h-12 sm:w-12 rounded-lg object-contain shrink-0"
             />
-            <div className="flex flex-col">
-              <span className="text-base sm:text-lg font-black font-display tracking-tight text-slate-900 leading-tight">
+            <div className="flex flex-col min-w-0">
+              <span className="text-sm sm:text-lg font-black font-display tracking-tight text-slate-900 leading-tight truncate">
                 MASTER MATHS MIND
               </span>
-              <div className="flex items-center gap-1.5 mt-0.5">
-                <span className="text-[11px] font-bold text-[#FF5E00] tracking-wider uppercase">
+              <div className="flex items-center gap-1 sm:gap-1.5 mt-0.5">
+                <span className="text-[9px] sm:text-[11px] font-bold text-[#FF5E00] tracking-wider uppercase whitespace-nowrap">
                   ABACUS ACADEMY
                 </span>
-                <span className="text-slate-300 text-xs">•</span>
-                <span className="bg-slate-100 border border-slate-200 text-slate-600 text-[9px] font-bold px-1.5 py-0.2 rounded-full uppercase tracking-wider">
+                <span className="text-slate-300 text-[10px] sm:text-xs">•</span>
+                <span className="bg-slate-100 border border-slate-200 text-slate-600 text-[8px] sm:text-[9px] font-bold px-1.5 py-0.5 rounded-full uppercase tracking-wider whitespace-nowrap shrink-0">
                   RJ GROUP
                 </span>
               </div>
@@ -93,19 +93,19 @@ export default function Navbar() {
           </div>
 
           {/* Mobile Menu */}
-          <div className="lg:hidden flex items-center gap-2">
+          <div className="lg:hidden flex items-center gap-1.5 shrink-0">
             <a
               href="#enquiry"
-              className="px-3 py-1.5 rounded-full bg-[#FF5E00] text-white font-bold text-xs"
+              className="px-3 py-1.5 rounded-full bg-[#FF5E00] text-white font-bold text-[11px] whitespace-nowrap shadow-xs"
             >
-              Demo
+              Free Demo
             </a>
             <button
               onClick={() => setIsOpen(!isOpen)}
               className="p-2 rounded-xl text-slate-700 hover:bg-slate-100 transition"
               aria-label="Toggle menu"
             >
-              {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+              {isOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
           </div>
 

@@ -21,11 +21,11 @@ export default function Courses() {
         </div>
 
         {/* 3 Clean Program Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 mb-8 sm:mb-10">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-8 mb-8 sm:mb-10">
           {COURSES.map((course) => (
             <div
               key={course.id}
-              className={`rounded-3xl p-7 bg-white border transition-all duration-200 flex flex-col justify-between relative shadow-sm hover:shadow-lg ${
+              className={`rounded-2xl sm:rounded-3xl p-5 sm:p-7 bg-white border transition-all duration-200 flex flex-col justify-between relative shadow-sm hover:shadow-lg ${
                 course.popular
                   ? 'border-amber-400 ring-2 ring-amber-400/20 shadow-md'
                   : 'border-slate-200/80 hover:border-slate-300'
@@ -88,8 +88,8 @@ export default function Courses() {
         </div>
 
         {/* Minimal Starter Kit Callout */}
-        <div className="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 flex flex-col md:flex-row items-center justify-between gap-6 shadow-sm">
-          <div className="flex items-center gap-4 text-center md:text-left">
+        <div className="bg-white rounded-2xl p-5 sm:p-8 border border-slate-200 flex flex-col md:flex-row items-center justify-between gap-4 sm:gap-6 shadow-sm">
+          <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-4 text-center sm:text-left">
             <div className="w-12 h-12 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center shrink-0">
               <Package className="w-6 h-6" />
             </div>
@@ -105,7 +105,7 @@ export default function Courses() {
 
           <a
             href="#enquiry"
-            className="px-6 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-wider whitespace-nowrap transition"
+            className="w-full md:w-auto text-center px-6 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-wider whitespace-nowrap transition"
           >
             Claim Kit with Demo →
           </a>

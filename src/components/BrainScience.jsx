@@ -61,7 +61,7 @@ export default function BrainScience() {
 
           <a
             href="#programs"
-            className="px-5 py-2.5 rounded-xl bg-[#FF5E00] hover:bg-[#E65100] text-white font-bold text-xs uppercase tracking-wider whitespace-nowrap transition shadow-xs shrink-0"
+            className="w-full md:w-auto text-center px-5 py-2.5 rounded-xl bg-[#FF5E00] hover:bg-[#E65100] text-white font-bold text-xs uppercase tracking-wider whitespace-nowrap transition shadow-xs shrink-0"
           >
             Explore Programs & Levels ↓
           </a>
