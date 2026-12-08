@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Build output (built during Render deploy)
+dist/
+
+# Environment & logs
+.env
+.env.*
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
